@@ -10,4 +10,9 @@
 将jdk文件夹拷贝至java安装目录：/Library/Java/JavaVirtualMachines
 
 在终端执行以下命令检查java是否安装完成
+
 `java -version`
+# 二、环境变量配置
+## 1.终端配置JAVA_HOME和PATH变量
+打开终端，输入以下命令打开.bash_profile文件
+`vim ~
