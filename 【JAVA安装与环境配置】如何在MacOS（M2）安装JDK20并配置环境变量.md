@@ -1,6 +1,6 @@
 # 一、JDK下载及安装
 ## 1.下载JDK
-通过Oracle官网下载JDK，本文档以最新版jdk20为例
+通过Oracle官网下载JDK，本文档以最新版jdk20为例，选择ARM64 Compressed Archive下载
 
 **jdk下载地址**：https://www.oracle.com/java/technologies/downloads/
 ![image](https://user-images.githubusercontent.com/67773721/236598181-e046080b-f934-4261-b688-ed9a58277ae3.png)
