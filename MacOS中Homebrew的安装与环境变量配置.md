@@ -10,7 +10,7 @@
 输入系统密码后再次回车，安装程序将自动完成
 
 ## 3.检验安装是否成功
-此时重启终端并输入以下命令会提示`zsh: command not found: brew`，是因为Homebrew的环境变量还未配置
+此时重启终端并输入命令`brew -v`会提示`zsh: command not found: brew`，是因为Homebrew的环境变量还未配置
 
 # 二、Homebrew环境变量配置
 ## 1.MacOS系统下的环境变量
@@ -35,3 +35,18 @@ f. ~/.bashrc
 3）~/.bashrc没有上述规则，它是bash shell打开的时候载入的。
 
 4）建议在c中添加环境变量，以下也是以在c中添加环境变量来演示的。
+
+## 2.添加环境变量
+打开终端，在命令行中输入`sudo vim ~/.bash_profile`
+
+在打开的bash_profile文件中添加一行命令（命令行模式中按i进入Insert模式）：
+
+`export PATH="/opt/homebrew/bin:$PATH"`
+
+按下esc键退出Insert模式，在命令行模式中输入:wq保存并退出
+
+在命令行中输入`source ~/.bash_profile`激活修改后的bash_profile文件
+
+## 3.检查是否安装成功
+此时打开终端，输入`brew -v`即可正常显示已安装的Homebrew版本号
+
