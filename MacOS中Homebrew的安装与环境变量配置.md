@@ -39,7 +39,7 @@ f. ~/.bashrc
 ## 2.添加环境变量
 ### 打开终端，在命令行中输入`sudo vim ~/.bash_profile`
 
-在打开的bash_profile文件中添加一行命令（命令行模式中按i进入Insert模式）：
+### 在打开的bash_profile文件中添加一行命令（命令行模式中按i进入Insert模式）：
 
 `export PATH="/opt/homebrew/bin:$PATH"`
 
