@@ -4,5 +4,24 @@
 
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
-## 2.打开MacOs终端，输入安装命令并回车
+## 2.使用MacOS终端安装Homebrew
+打开MacOS的终端，输入以上安装命令并回车
 
+输入系统密码后再次回车，安装程序将自动完成
+
+## 3.检验安装是否成功
+此时重启终端并输入以下命令会提示`zsh: command not found: brew`，是因为Homebrew的环境变量还未配置
+
+# 二、Homebrew环境变量配置
+## 1.MacOS系统下的环境变量
+a. /etc/profile
+b. /etc/paths
+c. ~/.bash_profile
+d. ~/.bash_login
+e. ~/.profile
+f. ~/.bashrc
+说明：
+1）其中a和b是系统级别的，系统启动就会加载，其余是用户接别的。
+2）c,d,e按照从前往后的顺序读取，如果c文件存在，则后面的几个文件就会被忽略不读了，以此类推。
+3）~/.bashrc没有上述规则，它是bash shell打开的时候载入的。
+4）建议在c中添加环境变量，以下也是以在c中添加环境变量来演示的。
