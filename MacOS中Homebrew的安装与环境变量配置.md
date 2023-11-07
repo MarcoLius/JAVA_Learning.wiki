@@ -1,19 +1,19 @@
 # 一、安装Homebrew
-## 1.访问Homebrew官网
+## 1.1 访问Homebrew官网
 打开[Homebrew](https://brew.sh/)官网，找到官方bash安装命令
 
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
-## 2.使用MacOS终端安装Homebrew
+## 1.2 使用MacOS终端安装Homebrew
 打开MacOS的终端，输入以上安装命令并回车
 
 输入系统密码后再次回车，安装程序将自动完成
 
-## 3.检验安装是否成功
+## 1.3 检验安装是否成功
 此时重启终端并输入命令`brew -v`会提示`zsh: command not found: brew`，是因为Homebrew的环境变量还未配置
 
 # 二、Homebrew环境变量配置
-## 1.MacOS系统下的环境变量
+## 2.1 MacOS系统下的环境变量
 a. /etc/profile
 
 b. /etc/paths
@@ -36,7 +36,7 @@ f. ~/.bashrc
 
 4. 建议在c中添加环境变量，以下也是以在c中添加环境变量来演示的。
 
-## 2.添加环境变量
+## 2.2 添加环境变量
 1. 打开终端，在命令行中输入`sudo vim ~/.bash_profile`
 
 2. 在打开的bash_profile文件中添加一行命令（命令行模式中按i进入Insert模式）：
@@ -47,6 +47,6 @@ f. ~/.bashrc
 
 5. 在命令行中输入`source ~/.bash_profile`激活修改后的bash_profile文件
 
-## 3.检查是否安装成功
+## 2.3 检查是否安装成功
 此时打开终端，输入`brew -v`即可正常显示已安装的Homebrew版本号
 
