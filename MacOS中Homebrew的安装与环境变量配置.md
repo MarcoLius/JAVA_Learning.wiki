@@ -15,11 +15,17 @@
 # 二、Homebrew环境变量配置
 ## 1.MacOS系统下的环境变量
 a. /etc/profile
+
 b. /etc/paths
+
 c. ~/.bash_profile
+
 d. ~/.bash_login
+
 e. ~/.profile
+
 f. ~/.bashrc
+
 说明：
 1）其中a和b是系统级别的，系统启动就会加载，其余是用户接别的。
 2）c,d,e按照从前往后的顺序读取，如果c文件存在，则后面的几个文件就会被忽略不读了，以此类推。
