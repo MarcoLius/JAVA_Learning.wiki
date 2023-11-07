@@ -37,15 +37,15 @@ f. ~/.bashrc
 4）建议在c中添加环境变量，以下也是以在c中添加环境变量来演示的。
 
 ## 2.添加环境变量
-### 打开终端，在命令行中输入`sudo vim ~/.bash_profile`
+1. 打开终端，在命令行中输入`sudo vim ~/.bash_profile`
 
-### 在打开的bash_profile文件中添加一行命令（命令行模式中按i进入Insert模式）：
+2. 在打开的bash_profile文件中添加一行命令（命令行模式中按i进入Insert模式）：
 
-`export PATH="/opt/homebrew/bin:$PATH"`
+3. `export PATH="/opt/homebrew/bin:$PATH"`
 
-按下esc键退出Insert模式，在命令行模式中输入:wq保存并退出
+4. 按下esc键退出Insert模式，在命令行模式中输入:wq保存并退出
 
-在命令行中输入`source ~/.bash_profile`激活修改后的bash_profile文件
+5. 在命令行中输入`source ~/.bash_profile`激活修改后的bash_profile文件
 
 ## 3.检查是否安装成功
 此时打开终端，输入`brew -v`即可正常显示已安装的Homebrew版本号
